@@ -31,6 +31,13 @@ button{
 }
 .btn{
     display: flex;
-    justify-content: space-between;
+    gap: 18px;
+    margin-left: 150px;
 
+}
+.clicks{
+    margin-top: 30px;
+}
+.clicks p{
+    padding: 3px;
 }
